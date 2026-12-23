@@ -1,0 +1,181 @@
+:root {
+  --bday-coral: #ff5e7e;
+  --bday-coral-dark: #e64566;
+  --bday-amber: #ffb703;
+  --bday-peach: #fff0e6;
+  --bday-cream: #fffaf5;
+  --bday-ink: #2b213a;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: var(--bday-ink);
+  background: linear-gradient(135deg, #fff5eb 0%, #ffe3ec 50%, #fff0d6 100%);
+  overflow-x: hidden;
+  position: relative;
+}
+
+.title-font {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Main Card */
+.birthday-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  border-radius: 2rem;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+.festive-badge {
+  background: linear-gradient(90deg, #44345c, #ff5ea1);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+/* Countdown Tiles */
+.time-box {
+  background: var(--bday-cream);
+  border-radius: 1.25rem;
+  border: 2px solid rgba(255, 94, 126, 0.16);
+  box-shadow: 0 10px 24px rgba(255, 94, 126, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.time-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(255, 94, 126, 0.14);
+}
+
+.time-value {
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-size: clamp(2.1rem, 4.5vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--bday-coral);
+  font-variant-numeric: tabular-nums;
+}
+
+.time-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6c627a;
+  margin-top: 0.35rem;
+}
+
+/* Buttons */
+.btn-festive {
+  background: linear-gradient(135deg, #44345c , #ff54cf);
+  color: #fff;
+  border: none;
+  box-shadow: 0 8px 20px rgba(255, 94, 126, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-festive:hover,
+.btn-festive:focus {
+  color: #fff;
+  background: linear-gradient(135deg, var(--bday-coral-dark), #f26841);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255, 94, 126, 0.4);
+}
+
+/* Modal */
+.birthday-modal {
+  border-radius: 1.75rem;
+  background: linear-gradient(180deg, #ffffff 0%, #fff7f2 100%);
+}
+
+.qr-frame {
+  border: 3px dashed rgba(255, 94, 126, 0.35);
+}
+
+#qrcode img,
+#qrcode canvas {
+  display: block;
+  margin: 0 auto;
+}
+
+.preview-link {
+  opacity: 0.65;
+  transition: opacity 0.2s ease;
+}
+
+.preview-link:hover {
+  opacity: 1;
+}
+
+/* Decorative Floating Dots */
+.bg-decorations {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.confetti-dot {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.45;
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+.dot-1 {
+  width: 90px;
+  height: 90px;
+  background: #ffcad4;
+  top: 8%;
+  left: 6%;
+}
+
+.dot-2 {
+  width: 60px;
+  height: 60px;
+  background: #ffd166;
+  top: 18%;
+  right: 10%;
+  animation-delay: -2s;
+}
+
+.dot-3 {
+  width: 110px;
+  height: 110px;
+  background: #ff9ebb;
+  bottom: 10%;
+  left: 12%;
+  animation-delay: -4s;
+}
+
+.dot-4 {
+  width: 75px;
+  height: 75px;
+  background: #a0e7e5;
+  bottom: 18%;
+  right: 8%;
+  animation-delay: -1.5s;
+}
+
+.dot-5 {
+  width: 45px;
+  height: 45px;
+  background: #ffb703;
+  top: 55%;
+  left: 4%;
+  animation-delay: -3.5s;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-18px) scale(1.05);
+  }
+}
