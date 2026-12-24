@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
 
@@ -39,7 +39,7 @@
             />
 
             <blockquote class="birthday-quote mx-auto mb-4">
-              “Having a birthday is like reaching a higher peak on a mountain. Pause to admire the view.”
+              “Nineteen looks so good on you — pause, smile, and soak in every moment.”
             </blockquote>
 
           </div>
@@ -56,8 +56,11 @@
             alt="Special memory together"
             class="together-img img-fluid rounded-4"
           />
-          <p class="together-caption title-font mb-0 mt-3">
-            A little gift from your brother
+          <p class="together-caption mb-1 mt-3">
+            A little gift from your brother ♥
+          </p>
+          <p class="together-subnote mb-0">
+            No matter how old you get, I’ll always be cheering you on.
           </p>
         </div>
       </div>
@@ -69,15 +72,15 @@
         <div class="card birthday-card border-0 shadow-lg text-center p-4 p-md-5">
           <div class="card-body">
             <span class="badge rounded-pill festive-badge px-3 py-2 mb-3">
-              December 25th Celebration
+              Almost Midnight • Dec 25
             </span>
 
-            <h1 class="display-4 fw-bold title-font mb-3">
-              Something Special Is Coming!
+            <h1 class="display-5 fw-bold title-font mb-3">
+              Your Birthday Surprise Unlocks Soon
             </h1>
 
             <p id="subtitle" class="lead text-muted mb-4 mb-md-5">
-              Counting down the moments until your birthday surprise unlocks.
+              When the clock hits zero, a secret QR code will appear just for you.
             </p>
 
             <!-- Countdown Grid -->
@@ -148,7 +151,7 @@
       <div class="modal-content birthday-modal border-0 shadow-lg text-center p-3 p-md-4">
         <div class="modal-header border-0 justify-content-center pb-0 position-relative">
           <h2 class="modal-title fs-2 fw-bold title-font" id="qrModalLabel">
-            Happy Birthday!
+            Happy 19th Birthday!
           </h2>
           <button
             type="button"
@@ -160,11 +163,15 @@
 
         <div class="modal-body py-4">
           <p class="text-muted mb-4">
-            The wait is over! Scan this QR code to claim your birthday surprise.
+            The wait is finally over! Scan below to unwrap your birthday gift.
           </p>
 
           <div class="qr-frame d-inline-block p-3 bg-white rounded-4 shadow-sm mb-3">
-            <div id="qrcode" aria-label="Birthday surprise QR code"></div>
+            <img
+              src="assets/qr-code.png"
+              alt="Birthday surprise QR code"
+              class="qr-img img-fluid"
+            />
           </div>
 
           <div class="mt-2">
@@ -175,7 +182,7 @@
               rel="noopener noreferrer"
               class="btn btn-festive rounded-pill px-4 py-2 fw-semibold"
             >
-              Open Surprise Link
+              
             </a>
           </div>
         </div>
@@ -189,9 +196,6 @@
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"
   ></script>
-
-  <!-- QRCode.js -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 
   <!-- Canvas Confetti -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>

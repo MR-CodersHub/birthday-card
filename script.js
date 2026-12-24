@@ -21,34 +21,17 @@ const unlockedBannerEl = document.getElementById('unlockedBanner');
 const reopenModalBtn = document.getElementById('reopenModalBtn');
 const previewBtn = document.getElementById('previewBtn');
 const giftLinkEl = document.getElementById('giftLink');
-const qrContainer = document.getElementById('qrcode');
 
 const qrModalElement = document.getElementById('qrModal');
 const qrModal = new bootstrap.Modal(qrModalElement);
 
 let countdownInterval = null;
 let hasTriggeredPopup = false;
-let qrGenerated = false;
+
+giftLinkEl.href = GIFT_URL;
 
 function pad(value) {
   return String(value).padStart(2, '0');
-}
-
-function generateQRCode() {
-  if (qrGenerated) return;
-  qrContainer.innerHTML = '';
-
-  new QRCode(qrContainer, {
-    text: GIFT_URL,
-    width: 210,
-    height: 210,
-    colorDark: '#2b213a',
-    colorLight: '#ffffff',
-    correctLevel: QRCode.CorrectLevel.H,
-  });
-
-  giftLinkEl.href = GIFT_URL;
-  qrGenerated = true;
 }
 
 function launchConfetti() {
@@ -78,7 +61,6 @@ function launchConfetti() {
 }
 
 function showSurprisePopup() {
-  generateQRCode();
   qrModal.show();
   launchConfetti();
 }
