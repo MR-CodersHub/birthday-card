@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Birthday Countdown — Dec 25</title>
+  <title>Birthday Invitation — Dec 25</title>
 
   <!-- Bootstrap 5 CSS -->
   <link
@@ -13,7 +13,7 @@
     crossorigin="anonymous"
   />
 
-  <!-- Google Fonts -->
+  <!-- Pre-existing Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,143 +22,86 @@
   />
 
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="invitation.css" />
 </head>
 <body class="d-flex flex-column min-vh-100" style="background-image: url(./assets/bg.jpeg);">
-  
-
-  <main class="container my-auto py-5 position-relative z-1">
+  <main class="container my-auto py-4 py-md-5 position-relative z-1">
     <div class="row justify-content-center">
-      <div class="col-12 col-lg-9 col-xl-8">
+      <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
         <div class="card birthday-card border-0 shadow-lg text-center p-4 p-md-5">
-          <div class="card-body">
-            <span class="badge rounded-pill festive-badge px-3 py-2 mb-3">
-              December 25th Celebration
-            </span>
+          <div class="card-body px-2 px-md-3">
+            <!-- Animated Wish Header -->
+            <header class="mb-3 position-relative">
+           
 
-            <h1 class="display-4 fw-bold title-font mb-3">
-              Something Special Is Coming!
-            </h1>
+              <h1 class="invite-title title-font mb-0">
+                <span class="wish-line wish-line-1">THIS KID</span>
+                <span class="wish-line wish-line-2">IS TURNING</span>
+                <span class="wish-line wish-line-3 wish-age">19TH</span>
+              </h1>
 
-            <p id="subtitle" class="lead text-muted mb-4 mb-md-5">
-              Counting down the moments until your birthday surprise unlocks.
-            </p>
+              <!-- Top-right sparkle -->
+              <svg class="doodle sparkle sparkle-tr" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 2 C17 11, 21 15, 30 16 C21 17, 17 21, 16 30 C15 21, 11 17, 2 16 C11 15, 15 11, 16 2 Z" />
+              </svg>
+            </header>
 
-            <!-- Countdown Grid -->
-            <div class="row g-3 g-md-4 justify-content-center mb-4" id="countdown">
-              <div class="col-6 col-sm-3">
-                <div class="time-box p-3 p-md-4">
-                  <div class="time-value" id="days">00</div>
-                  <div class="time-label">Days</div>
-                </div>
-              </div>
-              <div class="col-6 col-sm-3">
-                <div class="time-box p-3 p-md-4">
-                  <div class="time-value" id="hours">00</div>
-                  <div class="time-label">Hours</div>
-                </div>
-              </div>
-              <div class="col-6 col-sm-3">
-                <div class="time-box p-3 p-md-4">
-                  <div class="time-value" id="minutes">00</div>
-                  <div class="time-label">Minutes</div>
-                </div>
-              </div>
-              <div class="col-6 col-sm-3">
-                <div class="time-box p-3 p-md-4">
-                  <div class="time-value" id="seconds">00</div>
-                  <div class="time-label">Seconds</div>
-                </div>
-              </div>
-            </div>
+            <!-- Centerpiece Photo + Doodles -->
+            <section class="hero-stage position-relative mx-auto my-3">
+              <!-- Top-left bow -->
+              <svg class="doodle bow bow-tl" viewBox="0 0 80 70" aria-hidden="true">
+                <path d="M40 20 C24 6, 8 10, 12 20 C16 28, 30 24, 40 20 Z" />
+                <path d="M40 20 C56 6, 72 10, 68 20 C64 28, 50 24, 40 20 Z" />
+                <path d="M38 22 C30 38, 26 52, 22 62" />
+                <path d="M42 22 C48 38, 52 52, 56 64" />
+              </svg>
 
-            <!-- Shown once unlocked if user closes the modal -->
-            <div id="unlockedBanner" class="d-none mt-4">
-              <button
-                type="button"
-                class="btn btn-lg btn-festive px-4 py-2 rounded-pill fw-semibold"
-                id="reopenModalBtn"
+              <!-- Mid-left sparkle -->
+              <svg class="doodle sparkle sparkle-ml" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 2 C17 11, 21 15, 30 16 C21 17, 17 21, 16 30 C15 21, 11 17, 2 16 C11 15, 15 11, 16 2 Z" />
+              </svg>
+
+              <!-- Bottom-left bow -->
+              <svg class="doodle bow bow-bl" viewBox="0 0 80 70" aria-hidden="true">
+                <path d="M40 20 C24 6, 8 10, 12 20 C16 28, 30 24, 40 20 Z" />
+                <path d="M40 20 C56 6, 72 10, 68 20 C64 28, 50 24, 40 20 Z" />
+                <path d="M38 22 C30 38, 26 52, 22 62" />
+                <path d="M42 22 C48 38, 52 52, 56 64" />
+              </svg>
+
+              <!-- Middle-right bow -->
+              <svg class="doodle bow bow-mr" viewBox="0 0 80 70" aria-hidden="true">
+                <path d="M40 20 C24 6, 8 10, 12 20 C16 28, 30 24, 40 20 Z" />
+                <path d="M40 20 C56 6, 72 10, 68 20 C64 28, 50 24, 40 20 Z" />
+                <path d="M38 22 C30 38, 26 52, 22 62" />
+                <path d="M42 22 C48 38, 52 52, 56 64" />
+              </svg>
+
+              <!-- Bottom-right sparkle -->
+              <svg class="doodle sparkle sparkle-br" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 2 C17 11, 21 15, 30 16 C21 17, 17 21, 16 30 C15 21, 11 17, 2 16 C11 15, 15 11, 16 2 Z" />
+              </svg>
+
+              <img
+                src="assets/hero-img.png"
+                alt="Birthday kid wearing a party hat inside a scalloped frame"
+                class="hero-img img-fluid"
+              />
+            </section>
+
+            <!-- Bottom CTA Button linking to Countdown -->
+            <div class="mt-4 pt-1 wish-cta">
+              <a
+                href="countdown.html"
+                class="btn btn-lg btn-festive rounded-pill px-5 py-2 fw-semibold"
               >
-                Open Birthday QR Surprise
-              </button>
+                Open Invitation
+              </a>
             </div>
           </div>
         </div>
       </div>
     </div>
   </main>
-
-  <footer class="text-center py-3 position-relative z-1">
-    <small class="text-muted">
-      <button
-        type="button"
-        class="btn btn-link btn-sm text-decoration-none text-muted preview-link"
-        id="previewBtn"
-      >
-        Preview QR Popup
-      </button>
-    </small>
-  </footer>
-
-  <!-- QR Code Surprise Modal -->
-  <div
-    class="modal fade"
-    id="qrModal"
-    tabindex="-1"
-    aria-labelledby="qrModalLabel"
-    aria-hidden="true"
-  >
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content birthday-modal border-0 shadow-lg text-center p-3 p-md-4">
-        <div class="modal-header border-0 justify-content-center pb-0 position-relative">
-          <h2 class="modal-title fs-2 fw-bold title-font" id="qrModalLabel">
-            Happy Birthday!
-          </h2>
-          <button
-            type="button"
-            class="btn-close position-absolute end-0 top-0 m-2"
-            data-bs-dismiss="modal"
-            aria-label="Close"
-          ></button>
-        </div>
-
-        <div class="modal-body py-4">
-          <p class="text-muted mb-4">
-            The wait is over! Scan this QR code to claim your birthday surprise.
-          </p>
-
-          <div class="qr-frame d-inline-block p-3 bg-white rounded-4 shadow-sm mb-3">
-            <div id="qrcode" aria-label="Birthday surprise QR code"></div>
-          </div>
-
-          <div class="mt-2">
-            <a
-              id="giftLink"
-              href="#"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-festive rounded-pill px-4 py-2 fw-semibold"
-            >
-              Open Surprise Link
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Bootstrap 5 JS Bundle -->
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"
-  ></script>
-
-  <!-- QRCode.js -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
-  <!-- Canvas Confetti -->
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
-
-  <script src="script.js"></script>
 </body>
 </html>

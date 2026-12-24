@@ -110,6 +110,82 @@ body {
   opacity: 1;
 }
 
+/* Countdown First Hero Section */
+html {
+  scroll-behavior: smooth;
+}
+
+.countdown-hero-card {
+  animation: fadeSlideUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.countdown-hero-img {
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 24px rgba(43, 33, 58, 0.12));
+  animation: gentleBob 5s ease-in-out infinite;
+}
+
+.birthday-quote {
+  max-width: 520px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #5c506b;
+  font-style: italic;
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleBob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+/* Second Section: Together Photo */
+.together-frame {
+  max-width: 460px;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 1.5rem;
+  box-shadow: 0 14px 32px rgba(43, 33, 58, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.together-frame:hover {
+  transform: translateY(-4px) rotate(-0.5deg);
+  box-shadow: 0 18px 38px rgba(255, 94, 126, 0.18);
+}
+
+.together-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.together-caption {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--bday-ink);
+  letter-spacing: 0.01em;
+}
+
 /* Decorative Floating Dots */
 .bg-decorations {
   position: fixed;

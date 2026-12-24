@@ -1,0 +1,252 @@
+/* Uses pre-existing theme variables & typography from styles.css */
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Wish Heading */
+.invite-title {
+  font-weight: 700;
+  font-size: clamp(2.1rem, 6vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: 0.04em;
+  color: var(--bday-ink);
+  text-transform: uppercase;
+}
+
+.wish-line {
+  display: block;
+  opacity: 0;
+  animation: wishPopIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.wish-line-1 {
+  animation-delay: 0.12s;
+}
+
+.wish-line-2 {
+  animation-delay: 0.3s;
+}
+
+.wish-line-3 {
+  animation-delay: 0.48s;
+}
+
+.wish-age {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--bday-coral), var(--bday-amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.2em;
+  animation:
+    wishPopIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards,
+    wishPulse 2.8s ease-in-out 1.3s infinite;
+}
+
+.wish-badge {
+  opacity: 0;
+  animation: wishFadeDown 0.6s ease-out 0.05s forwards;
+}
+
+.wish-cta {
+  opacity: 0;
+  animation: wishPopIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.8s forwards;
+}
+
+/* Hero Photo Stage */
+.hero-stage {
+  max-width: 310px;
+  padding: 0 1.25rem;
+  opacity: 0;
+  animation: heroReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 255px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 22px rgba(43, 33, 58, 0.14));
+  animation: heroFloat 5s ease-in-out 1.4s infinite;
+  transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+  transform: scale(1.03) rotate(-1deg);
+}
+
+/* Hand-Drawn SVG Doodles */
+.doodle {
+  position: absolute;
+  pointer-events: none;
+}
+
+.bow {
+  width: 48px;
+  height: 42px;
+  fill: none;
+  stroke: var(--bday-coral);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.85;
+  animation: doodleSway 4.5s ease-in-out infinite;
+}
+
+.bow-tl {
+  top: 4%;
+  left: -2%;
+  --base-rot: -12deg;
+}
+
+.bow-bl {
+  bottom: 10%;
+  left: -4%;
+  --base-rot: 10deg;
+  animation-delay: -1.5s;
+}
+
+.bow-mr {
+  top: 42%;
+  right: -3%;
+  --base-rot: 12deg;
+  animation-delay: -2.7s;
+}
+
+.sparkle {
+  width: 20px;
+  height: 20px;
+  fill: var(--bday-amber);
+  fill-opacity: 0.25;
+  stroke: var(--bday-ink);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  opacity: 0.75;
+  animation: sparkleTwinkle 2.6s ease-in-out infinite;
+}
+
+.sparkle-tr {
+  right: 6%;
+  bottom: 6%;
+}
+
+.sparkle-ml {
+  top: 46%;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  animation-delay: -0.9s;
+}
+
+.sparkle-br {
+  bottom: 10%;
+  right: 2%;
+  width: 18px;
+  height: 18px;
+  animation-delay: -1.8s;
+}
+
+/* Keyframes */
+@keyframes wishPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes wishFadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wishPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes heroReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes doodleSway {
+  0%,
+  100% {
+    transform: rotate(var(--base-rot, 0deg)) translateY(0);
+  }
+  50% {
+    transform: rotate(calc(var(--base-rot, 0deg) + 5deg)) translateY(-5px);
+  }
+}
+
+@keyframes sparkleTwinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.9) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(12deg);
+  }
+}
+
+@media (max-width: 420px) {
+  .bow-tl,
+  .bow-bl {
+    left: 0;
+  }
+  .bow-mr {
+    right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wish-line,
+  .wish-age,
+  .wish-badge,
+  .wish-cta,
+  .hero-stage,
+  .hero-img,
+  .bow,
+  .sparkle {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
